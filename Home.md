@@ -1,4 +1,4 @@
 Welcome to the zizhi wiki!
 
-* Zizhi middle format
 * Zizhi syntax
+* [Zizhi intermediate representation](Zizhi-IR)
