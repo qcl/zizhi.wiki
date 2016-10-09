@@ -26,8 +26,8 @@ Zizhi's intermediate representation (IR)
     }
 
 ## Matcher
-   {
+    {
         "type": "matcher's type, please see supported type list",
         "identifier": "please see identifier",
         "parent": <Matcher>
-   }
+    }
