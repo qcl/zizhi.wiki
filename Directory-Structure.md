@@ -8,5 +8,6 @@
         testcaseB02
 
 If use XCTest in objective-C, it will generate
+
     testsuitA.m
     testsuitB.m
